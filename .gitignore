@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+.env
+
+# Python cache
+__pycache__/
+
+
+# Logs
+*.log
+
+# Test images / uploads
+*.jpg
+*.jpeg
+*.png
+*.pdf
